@@ -1,0 +1,79 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  background: #12295a;
+  padding: 18px 14px;
+}
+
+.brand-frame {
+  background: #fff;
+  border-radius: 12px;
+  padding: 10px;
+  margin-bottom: 22px;
+}
+.brand-frame img { display: block; max-width: 100%; height: 64px; margin: 0 auto; object-fit: contain; }
+
+.sidebar-caption {
+  margin: 0 8px 12px;
+  font-size: 11px;
+  letter-spacing: .08em;
+  color: #8fa0c8;
+}
+
+.steps { list-style: none; margin: 0 4px; padding: 0; position: relative; }
+.steps::before {
+  content: "";
+  position: absolute;
+  left: 19px; top: 30px; bottom: 30px;
+  width: 2px;
+  background: #2d4a85;
+}
+
+.step {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  margin-bottom: 6px;
+  border-radius: 12px;
+  color: #c9d4ee;
+}
+.step.active { background: #24448a; color: #fff; font-weight: 500; }
+
+.step-dot {
+  flex: none;
+  width: 20px; height: 20px;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 50%;
+  font-size: 11px; font-weight: 600;
+  background: #12295a;
+  color: #8fa0c8;
+  border: 1.5px solid #3a5a9c;
+  box-sizing: border-box;
+}
+.step.active .step-dot { background: #fff; color: #24448a; border-color: #fff; }
+.step.done .step-dot { background: #2fa36b; color: #fff; border-color: #2fa36b; }
+
+.step-text { font-size: 14px; line-height: 1.25; }
+.step-text small {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  font-weight: 400;
+  color: #8fa0c8;
+}
+.step.active .step-text small { color: #c9d4ee; }
+
+.help-card {
+  margin-top: auto;
+  padding: 12px;
+  border-radius: 12px;
+  background: #1a3a75;
+  color: #b4c2e3;
+}
+.help-card strong {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 13px; font-weight: 500; color: #fff;
+}
+.help-card p { margin: 4px 0 0; font-size: 12px; line-height: 1.5; }

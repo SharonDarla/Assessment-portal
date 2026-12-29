@@ -1,0 +1,374 @@
+/* All classes are prefixed with "ins-" so they never clash with other pages.
+   Colour variables (--blue-600, --ink-900 ...) come from register.css :root */
+
+.ins-page {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.ins-device-toggles { display: flex; flex-direction: column; gap: 16px; margin: 24px 0; }
+.ins-device-row { display: flex; align-items: center; justify-content: space-between; }
+.ins-device-label { display: inline-flex; align-items: center; gap: 10px; color: var(--ink-900); font-weight: 600; }
+.ins-device-switch { width: 56px; height: 30px; border: 0; border-radius: 18px; background: var(--line); padding: 3px; cursor: pointer; display: flex; align-items: center; justify-content: flex-start; transition: background .18s ease; }
+.ins-device-switch.is-on { background: var(--blue-600); justify-content: flex-end; }
+.ins-device-switch:focus-visible { outline: 3px solid var(--blue-100); outline-offset: 2px; }
+.ins-device-knob { width: 24px; height: 24px; border-radius: 50%; background: var(--white); display: grid; place-items: center; color: var(--blue-600); }
+
+/* ---------- Topbar ---------- */
+.ins-topbar {
+  height: 70px;
+  background: var(--white);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+}
+
+.ins-breadcrumb {
+  font-size: 13px;
+  color: var(--ink-600);
+  display: flex;
+  gap: 6px;
+}
+
+.ins-breadcrumb b {
+  color: var(--ink-900);
+  font-weight: 600;
+}
+
+.ins-account {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ins-account > div:last-child {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.3;
+}
+
+.ins-account strong { font-size: 13px; }
+.ins-account span { font-size: 11px; color: var(--ink-600); }
+
+.ins-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--blue-100);
+  color: var(--blue-600);
+  font-weight: 700;
+  font-size: 14px;
+  display: grid;
+  place-items: center;
+}
+
+/* ---------- Content ---------- */
+.ins-content {
+  padding: 40px clamp(24px, 3.2vw, 48px) 56px;
+  max-width: 1320px;
+  width: 100%;
+}
+
+.ins-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 22px;
+}
+
+.ins-eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--blue-600);
+  letter-spacing: 0.02em;
+  margin-bottom: 8px;
+}
+
+.ins-heading h1 {
+  margin: 0 0 6px;
+  font-size: clamp(28px, 2.2vw, 34px);
+  line-height: 1.2;
+  font-weight: 750;
+  letter-spacing: -0.01em;
+}
+
+.ins-heading p {
+  margin: 0;
+  font-size: 16px;
+  color: var(--ink-600);
+}
+
+.ins-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 20px;
+  border-radius: 999px;
+  background: var(--green-bg);
+  color: var(--green-text);
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  margin-top: 2px;
+}
+
+.ins-pill i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #1fa463;
+}
+
+/* ---------- Stats ---------- */
+.ins-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.ins-stat {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ins-stat span { font-size: 12px; color: var(--ink-600); }
+.ins-stat strong { font-size: 24px; font-weight: 700; color: var(--blue-600); }
+
+/* ---------- Grid ---------- */
+.ins-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.ins-left {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.ins-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: 0 1px 2px rgba(20, 40, 75, 0.04);
+  padding: 28px 30px 32px;
+}
+
+.ins-card h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  line-height: 1.35;
+  font-weight: 700;
+}
+
+.ins-sub {
+  margin: 0 0 20px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--ink-600);
+}
+
+/* ---------- Table ---------- */
+.ins-table-wrap { overflow-x: auto; }
+
+.ins-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.ins-table th {
+  text-align: left;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-600);
+  padding: 10px 12px;
+  background: var(--blue-50);
+  border-bottom: 1px solid var(--line);
+}
+
+.ins-table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink-900);
+}
+
+.ins-table tbody tr:last-child td { border-bottom: 0; }
+
+.ins-key {
+  display: inline-grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  margin-right: 10px;
+  border-radius: 50%;
+  background: var(--blue-100);
+  color: var(--blue-600);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* ---------- Rules ---------- */
+.ins-rules {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.ins-rule {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.ins-rule-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: var(--blue-50);
+  color: var(--blue-600);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.ins-rule strong { display: block; font-size: 15px; margin-top: 2px; }
+.ins-rule p { margin: 5px 0 0; font-size: 13px; line-height: 1.5; color: var(--ink-600); }
+
+/* ---------- Side card ---------- */
+.ins-side {
+  position: sticky;
+  top: 24px;
+}
+
+.ins-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px;
+  border: 1.5px solid var(--line);
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ink-900);
+  cursor: pointer;
+}
+
+.ins-check input {
+  width: 18px;
+  height: 18px;
+  margin: 1px 0 0;
+  accent-color: var(--blue-600);
+  flex-shrink: 0;
+}
+
+.ins-warning {
+  margin-top: 18px;
+  padding: 14px 16px;
+  background: #fff4d6;
+  border: 1.5px solid #f3dc9e;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ins-warning strong { font-size: 13px; color: #6b4600; }
+.ins-warning span { font-size: 12.5px; color: #8a6a2a; }
+
+.ins-start {
+  margin-top: 24px;
+  width: 100%;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--blue-600);
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.05s;
+}
+
+.ins-start:hover:not(:disabled) { background: var(--navy-700); }
+.ins-start:active:not(:disabled) { transform: translateY(1px); }
+.ins-start:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.ins-back {
+  margin-top: 12px;
+  width: 100%;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--blue-50);
+  color: var(--ink-900);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ins-back:hover { background: var(--blue-100); }
+
+.ins-start:focus-visible,
+.ins-back:focus-visible {
+  outline: 3px solid rgba(42, 93, 184, 0.45);
+  outline-offset: 2px;
+}
+
+.ins-grid {
+  display: flex;
+  flex-direction: column;   /* one after another */
+  gap: 20px;
+  width: 100%;
+}
+
+.ins-card {
+  width: 100%;              /* each card takes the full width */
+  box-sizing: border-box;
+}
+
+/* last card: no sticky/side behaviour, button sized to its content */
+.ins-before {
+  position: static;
+}
+
+.ins-before .ins-start {
+  width: auto;              /* use 100% if you want a full-width button */
+  align-self: flex-start;
+  margin-top: 16px;
+}
+
+/* rules in two columns on wide screens, one on mobile */
+.ins-rules {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 720px) {
+  .ins-rules {
+    grid-template-columns: 1fr;
+  }
+}
+

@@ -1,0 +1,29 @@
+ :root {
+  --font-ui: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-code: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --type-xs: 0.75rem;
+  --type-sm: 0.875rem;
+  --type-body: 1rem;
+  --type-lead: 1.125rem;
+  --type-h3: 1.25rem;
+  --type-h2: 1.75rem;
+  --type-h1: 2rem;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: var(--type-body);
+  font-weight: 400;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button, input, select, textarea { font: inherit; }
+code, pre { font-family: var(--font-code); }
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
